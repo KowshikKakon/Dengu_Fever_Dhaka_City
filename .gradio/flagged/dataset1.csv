@@ -1,0 +1,7 @@
+Gender,NS1,Area,Area Type,Dengue Test Result,timestamp
+Male,1,Sutrapur,Developed,"Prediction: Dengue Positive
+Positive Probability: 99.26%",2026-01-01 20:17:21.517240
+Male,1,Sutrapur,Developed,"Prediction: Dengue Positive
+Positive Probability: 99.26%",2026-01-01 20:17:24.090338
+Female,0,Cantonment,Developed,"Prediction: Dengue Negative
+Positive Probability: 2.71%",2026-01-01 21:04:07.427716
